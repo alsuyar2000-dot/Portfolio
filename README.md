@@ -4,7 +4,4 @@
 |:------------- |:---------------:| -------------:|
 | [Проверка гипотез для медицинского центра](https://github.com/alsuyar2000-dot/Portfolio/blob/main/Project_hospital/Hospital.ipynb) | Анализ факторов влияющих на время, которое проходит от выдачи направления до поступления пациента в медицинский центр | python, pandas, matplotlib, seaborn, numpy, scipy  |
 |   [ Ключевые бизнес-метрики фонда «АиФ. Доброе сердце»](https://datalens.yandex/bp82rcjp2i04u?_share_link=public)   |  Задача исследования — провести когортный анализ и рассчитать Retention Rate, LTV, средний чек, а также MAU       |    SQL, PostgreSQL, YandexDatalens        |
-| [](https://docs.google.com/spreadsheets/d/1V8NY5N_7zlLJBqwA4ecyiA5bWg0PAPOKfUy5odLfEW0/edit?usp=sharing) |  Анализ структуры доходов и расходов салона. сформировать отчёт на трёх листах: 
-отчёт о выручке и расходах с детализацией по каждой категории;
-отчёт о рентабельности промокампаний;
-отчёт о популярности товаров и услуг и выручке, которую они приносят.   |         |
+| [Салон для кудрявых Waves](https://docs.google.com/spreadsheets/d/1V8NY5N_7zlLJBqwA4ecyiA5bWg0PAPOKfUy5odLfEW0/edit?usp=sharing) |  Анализ структуры доходов и расходов салона c визуализацией | Google Sheets |
